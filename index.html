@@ -3,94 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>حصاد الترم الأول | دفعة الأبطال</title>
+    <title>بوابة حصاد الترم الأول | دفعة الأبطال</title>
     <style>
         :root {
-            --bg: #0b0e14;
-            --card-bg: #151921;
-            --accent: #00d2ff;
-            --gold: #ffcc00;
-            --text: #e0e0e0;
+            --bg: #0f172a;
+            --accent: #38bdf8;
+            --gold: #fbbf24;
+            --text: #f1f5f9;
+            --card-bg: #1e293b;
         }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
             background-color: var(--bg);
             color: var(--text);
             margin: 0;
+            text-align: center;
             scroll-behavior: smooth;
         }
-        /* بداية الموقع */
         header {
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            background: linear-gradient(to bottom, rgba(11, 14, 20, 0.8), #0b0e14), url('https://www.transparenttextures.com/patterns/dark-matter.png');
-            padding: 20px;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
         }
-        .quran {
-            font-size: 1.6rem;
-            color: var(--gold);
-            margin-bottom: 15px;
-            text-shadow: 0 0 10px rgba(255, 204, 0, 0.3);
-        }
-        .hero-title {
-            font-size: 2.5rem;
-            margin: 20px 0;
-            background: linear-gradient(to right, #00d2ff, #3a7bd5);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        /* الأقسام */
-        .container { max-width: 1100px; margin: auto; padding: 20px; }
-        h2 { text-align: center; color: var(--accent); border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 10px; margin-bottom: 30px; }
-        .section-title-wrap { text-align: center; margin-top: 50px; }
+        .quran { font-size: 1.6rem; color: var(--gold); margin-bottom: 20px; font-weight: bold; }
         
-        /* الكروت */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-        .card {
-            background: var(--card-bg);
-            padding: 25px;
-            border-radius: 15px;
+        /* تنسيق الصورة وجروبات الواتس */
+        .hero-section {
+            margin: 30px auto;
+            max-width: 600px;
+        }
+        .main-img {
+            width: 100%;
+            border-radius: 20px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            transition: 0.3s;
-            border: 1px solid #222;
+            border: 2px solid var(--accent);
         }
-        .card:hover { transform: translateY(-5px); border-color: var(--accent); }
-        .card h3 { margin-top: 0; color: var(--gold); }
-        
-        /* الأزرار */
-        .btn {
-            display: block;
-            background: #1e2533;
-            color: var(--accent);
-            text-decoration: none;
-            padding: 10px;
-            margin: 8px 0;
-            border-radius: 8px;
-            text-align: center;
+        .whatsapp-tag {
+            background: #25D366;
+            color: white;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            margin-top: -20px;
+            position: relative;
+            z-index: 10;
             font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .intro-text { font-size: 1.25rem; max-width: 900px; margin: 25px auto; line-height: 1.8; opacity: 0.9; }
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+        .section-title { color: var(--accent); margin: 60px 0 30px; font-size: 2.2rem; border-bottom: 2px solid #334155; display: inline-block; padding-bottom: 10px; }
+        
+        .subject-group { margin-bottom: 50px; text-align: right; }
+        .subject-name { color: var(--gold); font-size: 1.8rem; margin-bottom: 20px; border-right: 5px solid var(--accent); padding-right: 15px; }
+        
+        .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+        .link-card {
+            background: var(--card-bg);
+            padding: 15px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: bold;
+            border: 1px solid #334155;
             transition: 0.3s;
-            border: 1px solid #333;
-        }
-        .btn:hover { background: var(--accent); color: #000; }
-        
-        /* لوحة الشرف */
-        .honor-card { text-align: center; border-top: 3px solid var(--gold); }
-        .honor-name { font-size: 1.3rem; font-weight: bold; color: var(--gold); margin-bottom: 10px; }
-        .whatsapp-num { color: #25D366; font-family: monospace; font-size: 1.1rem; }
-        
-        /* الختام */
-        footer {
-            background: #07090d;
-            padding: 50px 20px;
             text-align: center;
-            margin-top: 100px;
         }
-        .dev-name { color: var(--accent); font-size: 1.5rem; font-weight: bold; }
-        .owner { font-size: 0.9rem; opacity: 0.6; margin-top: 20px; }
+        .link-card:hover { background: var(--accent); color: #000; transform: translateY(-5px); }
+
+        .honor-list { font-size: 2.2rem; list-style: none; padding: 0; line-height: 2.2; margin-top: 30px; }
+        .name-item { font-weight: bold; background: linear-gradient(to left, #fff, var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        footer { background: #020617; padding: 60px 20px; border-top: 1px solid #1e293b; margin-top: 80px; }
+        .dev { font-size: 1.7rem; color: var(--accent); font-weight: bold; }
     </style>
 </head>
 <body>
@@ -98,84 +83,70 @@
 <header>
     <div class="quran">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
     <div class="quran">﴿وَقُلِ اعْمَلُوا فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ﴾</div>
-    <h1 class="hero-title">انتهى الفصل الأول بنجاح!</h1>
-    <p>استراحة محارب.. شكراً لكل من ترك بصمة جميلة في هذه الرحلة</p>
-    <a href="#links" class="btn" style="padding: 15px 30px; margin-top: 20px;">دخول الأرشيف</a>
+    
+    <div class="hero-section">
+        <img src="https://i.ibb.co/sJ3pTbr3/image.jpg" alt="صورة الدفعة" class="main-img">
+        <div class="whatsapp-tag">📱 جروباتنا اللي جمعتنا وشهدت على رحلتنا</div>
+    </div>
+    
+    <div class="intro-text">
+        انتهى الفصل الأول.. حكاية تعب كللناها بالنجاح بفضل الله ثم بتكاتفنا. 
+        بين رسايل الواتس ومناقشات المذاكرة، عشنا أيام مش هتتنسي.
+        دلوقتي وقت الراحة.. استمتعوا بإجازتكم يا أبطال.
+    </div>
 </header>
 
-<div class="container" id="links">
-    <div class="section-title-wrap"><h2>🏛️ أرشيف الإنقاذ (مواقع مصطفى سلام)</h2></div>
-    <div class="grid">
-        <div class="card">
-            <h3>🩺 الإسعافات الأولية</h3>
-            <p>نفس البنك بأشكال مختلفة لتناسب راحتكم:</p>
-            <a href="https://mostafasalam447-collab.github.io/first-aid-quizzz/" target="_blank" class="btn">الواجهة الكلاسيكية</a>
-            <a href="https://mostafasalam447-collab.github.io/first-aid-quiz1/" target="_blank" class="btn">الواجهة المودرن</a>
-            <a href="https://mostafasalam447-collab.github.io/first-aid-quiz4/" target="_blank" class="btn">النسخة المترجمة</a>
-        </div>
-        <div class="card">
-            <h3>💬 مهارات التواصل</h3>
-            <a href="https://mostafasalam447-collab.github.io/co/" target="_blank" class="btn">البنك الكامل - إنجليزي</a>
-            <a href="https://mostafasalam447-collab.github.io/C/" target="_blank" class="btn">150 سؤال اختر</a>
-            <a href="https://mostafasalam447-collab.github.io/c1/" target="_blank" class="btn">جـ1 (مترجم ومفسر)</a>
-            <a href="https://mostafasalam447-collab.github.io/Communication-Right-and-Wrong-/" target="_blank" class="btn">أسئلة الصح والخطأ</a>
-        </div>
-        <div class="card">
-            <h3>📝 الإنجليزي الطبي</h3>
-            <a href="https://mostafasalam447-collab.github.io/English/" target="_blank" class="btn">المقالي والمصطلحات</a>
-            <a href="https://mostafasalam447-collab.github.io/ENGLISH1/" target="_blank" class="btn">أسئلة الإكمال</a>
-            <a href="https://mostafasalam447-collab.github.io/English2/" target="_blank" class="btn">اختبارات (1 - 50)</a>
-            <a href="https://mostafasalam447-collab.github.io/ENGLISH5/" target="_blank" class="btn">اختبار (صح وخطأ)</a>
+<div class="container">
+    <h2 class="section-title">🏛️ أرشيف الإنقاذ الشامل</h2>
+
+    <div class="subject-group">
+        <div class="subject-name">🩺 مادة اللغة الإنجليزية الطبية</div>
+        <div class="links-grid">
+            <a href="https://mostafasalam447-collab.github.io/En/" class="link-card" style="border: 2px solid var(--gold);">🎯 بنك الإنجليزي الشامل (بدون ترجمة)</a>
+            <a href="https://mostafasalam447-collab.github.io/English/" class="link-card">المقالي والمصطلحات المهمة</a>
+            <a href="https://mostafasalam447-collab.github.io/ENGLISH1/" class="link-card">أسئلة الإكمال (Complete)</a>
+            <a href="https://mostafasalam447-collab.github.io/English2/" class="link-card">اختياري (جـ1: 1-50)</a>
+            <a href="https://mostafasalam447-collab.github.io/ENGLISH5/" class="link-card">أسئلة الصح والخطأ (✓✗)</a>
         </div>
     </div>
 
-    <div class="section-title-wrap"><h2>🏆 لوحة الشرف (Wall of Honor)</h2></div>
-    <div class="grid">
-        <div class="card honor-card">
-            <div class="honor-name">عبدالله جاد</div>
-            <p>السند الحقيقي.. مجهود جبار في صمت وصناعة للفارق.</p>
-            <div class="whatsapp-num">📱 01115255682</div>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">محمد إبراهيم</div>
-            <p>بوصلة الفريق.. هدوء وقت العاصفة ورؤية ثاقبة.</p>
-            <div class="whatsapp-num">📱 01090467100</div>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">محمد زعزع</div>
-            <p>شعلة النشاط.. طاقة إيجابية أجبرت الكل على النجاح.</p>
-            <div class="whatsapp-num">📱 01281503149</div>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">عبدالرحمن</div>
-            <p>الجدعنة والأصل.. الجندي الحاضر في كل ثغرة والداعم للجميع.</p>
-            <div class="whatsapp-num">📱 01557215807</div>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">رويدا</div>
-            <p>رقيّ التعامل ودقة الإنجاز.. لمستها جعلت الصعب سهلاً.</p>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">هبة حسيب</div>
-            <p>رمز الالتزام والهدوء النفسي.. طمأنينة وسط الضغوط.</p>
-        </div>
-        <div class="card honor-card">
-            <div class="honor-name">أريج</div>
-            <p>منبع الذكاء والإبداع.. سباقة بالمعلومة وحاضرة بالحلول.</p>
+    <div class="subject-group">
+        <div class="subject-name">💬 مادة مهارات التواصل (Communication)</div>
+        <div class="links-grid">
+            <a href="https://mostafasalam447-collab.github.io/co/" class="link-card">البنك الكامل (إنجليزي)</a>
+            <a href="https://mostafasalam447-collab.github.io/C/" class="link-card">150 سؤال اختر (إنجليزي)</a>
+            <a href="https://mostafasalam447-collab.github.io/Communication-Right-and-Wrong-/" class="link-card">إنجليزي: صح وخطأ</a>
+            <a href="https://mostafasalam447-collab.github.io/c1/" class="link-card">مترجم: اختر (جـ1)</a>
+            <a href="https://mostafasalam447-collab.github.io/c4/" class="link-card">مترجم: صح وخطأ</a>
         </div>
     </div>
 
-    <div style="text-align:center; margin-top: 60px;">
-        <h3>شكراً لكل من شارك بمعلومة ولو بسيطة.. أنتم أساس هذا النجاح.</h3>
-        <p>الآن.. افصلوا تماماً واستمتعوا بالإجازة، نلقاكم في الترم الثاني بكل حماس!</p>
+    <div class="subject-group">
+        <div class="subject-name">🩹 مادة الإسعافات الأولية</div>
+        <div class="links-grid">
+            <a href="https://mostafasalam447-collab.github.io/first-aid-quizzz/" class="link-card">بنك الإسعافات (الواجهة 1)</a>
+            <a href="https://mostafasalam447-collab.github.io/first-aid-quiz1/" class="link-card">بنك الإسعافات (الواجهة 2)</a>
+            <a href="https://mostafasalam447-collab.github.io/first-aid-quiz4/" class="link-card">بنك الإسعافات (المترجم)</a>
+        </div>
     </div>
+
+    <h2 class="section-title">🏆 لوحة الشرف</h2>
+    <ul class="honor-list">
+        <li class="name-item">محمد إبراهيم</li>
+        <li class="name-item">عبدالله جاد</li>
+        <li class="name-item">رويدا</li>
+        <li class="name-item">محمد زعزع</li>
+        <li class="name-item">هبه حسيب</li>
+        <li class="name-item">عبدالرحمن</li>
+        <li class="name-item">أريج</li>
+    </ul>
+
 </div>
 
 <footer>
-    <p>تمت البرمجة والتطوير بواسطة</p>
-    <div class="dev-name">مصطفى سلام</div>
-    <p>الذي طوّع الكود لخدمة زملائه طوال الترم</p>
-    <div class="owner">مع خالص حبي وتقديري للجميع.. أخوكم صاحب الفكرة</div>
+    <p>تمت البرمجة والتطوير بواسطة المبدع</p>
+    <div class="dev">مصطفى سلام</div>
+    <div style="margin-top: 20px; font-size: 1rem; opacity: 0.7;">مع خالص حبي وتقديري للجميع.. أخوكم صاحب الفكرة</div>
 </footer>
 
 </body>
